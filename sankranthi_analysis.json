@@ -1,0 +1,447 @@
+
+{
+  "project": "Sankranthi Business Sentiment Challenge",
+  "festival": "Sankranthi and Pongal",
+  "festival_year": 2027,
+  "report_date": "2026-12-04",
+  "coverage": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka"
+  ],
+  "research_methodology": [
+    {
+      "stage": "A",
+      "task": "Identify major business and agricultural regions across five South Indian states."
+    },
+    {
+      "stage": "B",
+      "task": "Identify credible regional news, financial and agricultural information sources."
+    },
+    {
+      "stage": "C",
+      "task": "Analyze cultural, business and harvesting sentiment using available evidence."
+    },
+    {
+      "stage": "D",
+      "task": "Consolidate regional findings, validate the structure and generate JSON."
+    }
+  ],
+  "states_analysis": [
+    {
+      "state": "Andhra Pradesh",
+      "festival_name": "Sankranthi",
+      "business_regions": [
+        {
+          "region": "Vijayawada",
+          "business_sectors": ["Retail", "Textiles", "Transport", "Food"],
+          "business_opportunities": [
+            "Festive shopping",
+            "Traditional clothing",
+            "Sweet and food sales"
+          ]
+        },
+        {
+          "region": "Visakhapatnam",
+          "business_sectors": ["Retail", "Tourism", "Hospitality"],
+          "business_opportunities": [
+            "Holiday tourism",
+            "Restaurant sales",
+            "Festive retail"
+          ]
+        },
+        {
+          "region": "Guntur",
+          "business_sectors": ["Agriculture", "Wholesale", "Food processing"],
+          "business_opportunities": [
+            "Paddy trading",
+            "Agricultural supply",
+            "Food distribution"
+          ]
+        },
+        {
+          "region": "Rajahmundry",
+          "business_sectors": ["Agriculture", "Retail", "Traditional food"],
+          "business_opportunities": [
+            "Agricultural trading",
+            "Festive food products",
+            "Local retail"
+          ]
+        }
+      ],
+      "sentiment_websites": [
+        "Eenadu",
+        "Sakshi",
+        "The Hindu"
+      ],
+      "sentiment_analysis": {
+        "cultural": {
+          "sentiment": "Positive",
+          "details": "Bhogi celebrations, traditional rangolis, kite flying and family gatherings."
+        },
+        "business": {
+          "sentiment": "Positive",
+          "details": "Potential increase in apparel, jewellery, food, retail and transportation demand."
+        },
+        "harvesting": {
+          "sentiment": "Mixed",
+          "details": "Paddy harvesting activity is important, while weather conditions and procurement prices may influence farmer sentiment."
+        }
+      },
+      "business_risks": [
+        "Unseasonal rainfall",
+        "Agricultural price fluctuations",
+        "Transportation disruptions"
+      ]
+    },
+    {
+      "state": "Telangana",
+      "festival_name": "Sankranthi",
+      "business_regions": [
+        {
+          "region": "Hyderabad",
+          "business_sectors": ["Gold", "Retail", "E-commerce", "Hospitality"],
+          "business_opportunities": [
+            "Jewellery purchases",
+            "Online festive sales",
+            "Restaurant and hotel bookings"
+          ]
+        },
+        {
+          "region": "Warangal",
+          "business_sectors": ["Textiles", "Agriculture", "Retail"],
+          "business_opportunities": [
+            "Traditional clothing",
+            "Agricultural trading",
+            "Festive markets"
+          ]
+        },
+        {
+          "region": "Karimnagar",
+          "business_sectors": ["Agriculture", "Wholesale", "Retail"],
+          "business_opportunities": [
+            "Paddy trading",
+            "Farm equipment",
+            "Local consumer markets"
+          ]
+        },
+        {
+          "region": "Nizamabad",
+          "business_sectors": ["Agriculture", "Food processing", "Wholesale"],
+          "business_opportunities": [
+            "Agricultural distribution",
+            "Food processing",
+            "Commodity trading"
+          ]
+        }
+      ],
+      "sentiment_websites": [
+        "Telangana Today",
+        "Deccan Chronicle",
+        "Business Standard"
+      ],
+      "sentiment_analysis": {
+        "cultural": {
+          "sentiment": "Positive",
+          "details": "Pedda Panduga celebrations, colourful rangolis, Haridasu traditions and kite festivals."
+        },
+        "business": {
+          "sentiment": "Positive",
+          "details": "Potential growth in jewellery, e-commerce, hospitality and festive retail activity."
+        },
+        "harvesting": {
+          "sentiment": "Mixed",
+          "details": "Paddy and cotton markets are influenced by crop yields, procurement and commodity prices."
+        }
+      },
+      "business_risks": [
+        "Commodity price fluctuations",
+        "Weather uncertainty",
+        "Urban logistics challenges"
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "festival_name": "Pongal",
+      "business_regions": [
+        {
+          "region": "Chennai",
+          "business_sectors": ["Retail", "Gold", "Textiles", "Hospitality"],
+          "business_opportunities": [
+            "Pongal shopping",
+            "Jewellery sales",
+            "Consumer goods"
+          ]
+        },
+        {
+          "region": "Coimbatore",
+          "business_sectors": ["Textiles", "Manufacturing", "Retail"],
+          "business_opportunities": [
+            "Textile sales",
+            "Industrial supplies",
+            "Festive retail"
+          ]
+        },
+        {
+          "region": "Madurai",
+          "business_sectors": ["Tourism", "Food", "Retail"],
+          "business_opportunities": [
+            "Traditional food products",
+            "Tourism",
+            "Festive shopping"
+          ]
+        },
+        {
+          "region": "Salem",
+          "business_sectors": ["Agriculture", "Textiles", "Wholesale"],
+          "business_opportunities": [
+            "Sugarcane trading",
+            "Agricultural distribution",
+            "Textile sales"
+          ]
+        }
+      ],
+      "sentiment_websites": [
+        "Dinamalar",
+        "The Hindu",
+        "Financial Express"
+      ],
+      "sentiment_analysis": {
+        "cultural": {
+          "sentiment": "Positive",
+          "details": "Bhogi, Surya Pongal, Maattu Pongal and traditional celebrations including Jallikattu in relevant areas."
+        },
+        "business": {
+          "sentiment": "Positive",
+          "details": "Potential increase in textile, jewellery, consumer durable and traditional food sales."
+        },
+        "harvesting": {
+          "sentiment": "Mixed",
+          "details": "Paddy and sugarcane production are important, with rainfall and water availability influencing harvest outcomes."
+        }
+      },
+      "business_risks": [
+        "Monsoon variability",
+        "Water availability",
+        "Agricultural input costs"
+      ]
+    },
+    {
+      "state": "Kerala",
+      "festival_name": "Makara Sankranti",
+      "business_regions": [
+        {
+          "region": "Kochi",
+          "business_sectors": ["Tourism", "Retail", "Gold", "Hospitality"],
+          "business_opportunities": [
+            "Tourism services",
+            "Jewellery sales",
+            "Retail shopping"
+          ]
+        },
+        {
+          "region": "Thiruvananthapuram",
+          "business_sectors": ["Tourism", "Retail", "Hospitality"],
+          "business_opportunities": [
+            "Religious tourism",
+            "Hospitality services",
+            "Local retail"
+          ]
+        },
+        {
+          "region": "Kozhikode",
+          "business_sectors": ["Food", "Retail", "Wholesale"],
+          "business_opportunities": [
+            "Traditional food sales",
+            "Wholesale trading",
+            "Festive retail"
+          ]
+        },
+        {
+          "region": "Thrissur",
+          "business_sectors": ["Gold", "Retail", "Tourism"],
+          "business_opportunities": [
+            "Jewellery purchases",
+            "Retail activity",
+            "Religious tourism"
+          ]
+        }
+      ],
+      "sentiment_websites": [
+        "Malayala Manorama",
+        "Mathrubhumi",
+        "The New Indian Express"
+      ],
+      "sentiment_analysis": {
+        "cultural": {
+          "sentiment": "Positive",
+          "details": "Makara Sankranti and Makaravilakku have religious and cultural significance, particularly around Sabarimala."
+        },
+        "business": {
+          "sentiment": "Positive",
+          "details": "Potential opportunities in religious tourism, hospitality, gold and traditional food markets."
+        },
+        "harvesting": {
+          "sentiment": "Mixed",
+          "details": "Agricultural activity includes paddy and plantation crops, with seasonal conditions influencing production."
+        }
+      },
+      "business_risks": [
+        "Tourism seasonality",
+        "Weather disruptions",
+        "Agricultural market fluctuations"
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "festival_name": "Sankranti and Suggi",
+      "business_regions": [
+        {
+          "region": "Bengaluru",
+          "business_sectors": ["Retail", "FMCG", "Gold", "Hospitality"],
+          "business_opportunities": [
+            "Urban festive shopping",
+            "Jewellery purchases",
+            "Food and FMCG sales"
+          ]
+        },
+        {
+          "region": "Mysuru",
+          "business_sectors": ["Tourism", "Retail", "Agriculture"],
+          "business_opportunities": [
+            "Tourism services",
+            "Traditional food sales",
+            "Festive shopping"
+          ]
+        },
+        {
+          "region": "Hubballi-Dharwad",
+          "business_sectors": ["Agriculture", "Wholesale", "Retail"],
+          "business_opportunities": [
+            "Commodity trading",
+            "Agricultural distribution",
+            "Local retail"
+          ]
+        },
+        {
+          "region": "Mangaluru",
+          "business_sectors": ["Food", "Retail", "Tourism"],
+          "business_opportunities": [
+            "Traditional food products",
+            "Tourism",
+            "Festive retail"
+          ]
+        }
+      ],
+      "sentiment_websites": [
+        "Prajavani",
+        "Deccan Herald",
+        "The Times of India"
+      ],
+      "sentiment_analysis": {
+        "cultural": {
+          "sentiment": "Positive",
+          "details": "Suggi Habba, Ellu Birodhu, sesame-jaggery exchanges and cattle-related traditions."
+        },
+        "business": {
+          "sentiment": "Positive",
+          "details": "Potential increase in FMCG, apparel, traditional food and rural retail activity."
+        },
+        "harvesting": {
+          "sentiment": "Mixed",
+          "details": "Rabi crop and sugarcane activity are influenced by regional rainfall, irrigation and market prices."
+        }
+      },
+      "business_risks": [
+        "Rainfall variability",
+        "Commodity price changes",
+        "Agricultural supply disruptions"
+      ]
+    }
+  ],
+  "cross_state_business_opportunities": [
+    {
+      "sector": "Textiles and Apparel",
+      "opportunity": "Target festive clothing demand through regional retail campaigns.",
+      "target_regions": [
+        "Vijayawada",
+        "Hyderabad",
+        "Chennai",
+        "Coimbatore",
+        "Bengaluru"
+      ]
+    },
+    {
+      "sector": "Gold and Jewellery",
+      "opportunity": "Develop festival promotions and regional jewellery campaigns.",
+      "target_regions": [
+        "Hyderabad",
+        "Chennai",
+        "Kochi",
+        "Thrissur",
+        "Bengaluru"
+      ]
+    },
+    {
+      "sector": "Agriculture and Food Processing",
+      "opportunity": "Improve procurement, storage, distribution and seasonal food supply.",
+      "target_regions": [
+        "Guntur",
+        "Nizamabad",
+        "Salem",
+        "Karimnagar",
+        "Hubballi-Dharwad"
+      ]
+    },
+    {
+      "sector": "Tourism and Hospitality",
+      "opportunity": "Promote regional festival tourism and accommodation packages.",
+      "target_regions": [
+        "Visakhapatnam",
+        "Madurai",
+        "Kochi",
+        "Mysuru",
+        "Thiruvananthapuram"
+      ]
+    }
+  ],
+  "consolidated_summary": {
+    "overall_cultural_sentiment": "Positive",
+    "overall_business_outlook": "Potentially Positive",
+    "overall_harvesting_outlook": "Mixed",
+    "key_business_drivers": [
+      "Festive consumer spending",
+      "Traditional clothing and jewellery purchases",
+      "Tourism and transportation",
+      "Agricultural procurement",
+      "Seasonal food demand"
+    ],
+    "key_risks": [
+      "Unseasonal rainfall",
+      "Commodity price fluctuations",
+      "Agricultural production uncertainty",
+      "Transportation disruptions"
+    ],
+    "recommendations": [
+      "Prioritize high-demand festive retail categories.",
+      "Develop state-specific marketing campaigns.",
+      "Monitor crop prices and procurement trends.",
+      "Use regional news and agricultural data to update sentiment.",
+      "Plan inventory based on verified local demand."
+    ]
+  },
+  "data_quality": {
+    "source_verification": "Pending",
+    "sentiment_scores": "Not calculated",
+    "statistics": "Not verified",
+    "website_urls": "To be retrieved and validated",
+    "limitations": [
+      "Sentiment descriptions are initial research hypotheses, not verified live market findings.",
+      "Business opportunities require confirmation using current regional data.",
+      "Agricultural outlook must be checked against official crop and weather reports.",
+      "Festival-specific activity varies across regions and communities."
+    ]
+  }
+}
